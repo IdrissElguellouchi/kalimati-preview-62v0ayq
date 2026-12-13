@@ -1,0 +1,54 @@
+.pose{display:block;aspect-ratio:1;background:url('./assets/poses.webp') no-repeat;background-size:300% 200%;flex:none}
+.p0{background-position:0 0}.p1{background-position:50% 0}.p2{background-position:100% 0}.p3{background-position:0 100%}.p4{background-position:50% 100%}.p5{background-position:100% 100%}
+.chapters .pose{width:54px;margin-inline:15px}
+.journey{position:relative;background:#0b4643;color:#fff9eb;transition:background-color .65s ease;isolation:isolate}
+.companion{position:sticky;top:0;display:grid;place-items:center;height:100svh;width:49%;pointer-events:none;z-index:1}
+.companion+.lesson{margin-top:-100svh}
+.mascot{width:min(38vw,58svh,540px);position:relative;filter:drop-shadow(0 18px 18px #13080640)}
+[dir=rtl] .mascot{transform:scaleX(-1)}
+.spotlight{position:absolute;width:100%;height:100%;background:radial-gradient(ellipse closest-side,#ffd58059,transparent),radial-gradient(ellipse 37% 4% at 50% calc(50% + min(18vw,28svh,255px)),#1c0f0966,transparent)}
+.spotlight:before,.spotlight:after{content:'';position:absolute;inset:15% 6%;border-radius:49% 51% 42% 58% / 60% 45% 55% 40%;border:1px solid #ffe19d26;rotate:-16deg}
+.spotlight:after{rotate:22deg;inset:14% 8%}
+.moment.lesson{display:flex;align-items:center;padding:110px 0 132px;padding-inline:50% 7%;background:transparent;color:inherit;overflow:visible}
+.lesson:after{display:none}
+.lesson-copy{max-width:680px}
+.lesson h2,.privacy h2{font-size:clamp(38px,4.2vw,72px);line-height:1.04;text-wrap:balance;color:inherit}
+.lesson-copy>p,.privacy p{margin-top:20px;font-size:clamp(18px,1.4vw,24px);line-height:1.5;text-wrap:pretty}
+.experiment{margin:clamp(22px,4vh,56px) 0}
+.experiment output{display:block;color:#ffdf96;font-weight:700;font-size:clamp(23px,2vw,36px);line-height:1.2}
+.experiment output:before{content:'« '}.experiment output:after{content:' »'}
+.experiment>div{display:flex;gap:clamp(14px,2vw,38px);border-bottom:1px solid #ffffff40;margin-top:8px}
+.experiment button{font:inherit;font-size:clamp(15px,1.2vw,20px);padding:12px 0;border-bottom:3px solid transparent;color:#fff9ebdf}
+.experiment button:is(:hover,[aria-pressed=true]){border-color:#ffda84;color:#ffdf96}
+.principle h3{color:inherit;font-size:clamp(18px,1.4vw,24px);margin:0 0 9px;letter-spacing:normal}
+.principle p,.principle a{display:inline;line-height:1.55;font-size:clamp(16px,1.15vw,20px);color:#fffaf0d9}
+.principle a{text-decoration:underline;text-underline-offset:4px;font-size:14px;margin-inline-start:5px}
+[dir=rtl] :is(.lesson,.privacy) :is(h2,p,output){line-height:1.5;letter-spacing:normal}
+.moment.suivi{background:radial-gradient(ellipse at 80% 35%,#345951,#092f2c 75%)}
+.report .pose{width:clamp(85px,8vw,130px)}
+.privacy{display:flex;align-items:center;justify-content:center;gap:5vw;background:#082924;color:#fff9eb;padding:90px 7vw 165px}
+.privacy>.pose{width:min(26vw,360px)}
+.privacy>div+div{max-width:620px}
+.privacy small{display:block;margin-top:24px;color:#bfd5ce}
+@media(max-width:850px){
+ .companion{width:100%;height:35svh;padding-top:58px;background:inherit;mask-image:linear-gradient(black 96%,transparent)}
+ .mascot{width:min(60vw,calc(35svh - 66px))}
+ .spotlight{background:radial-gradient(ellipse closest-side,#ffd58053,transparent)}
+ .spotlight:before,.spotlight:after{display:none}
+ .companion+.lesson{margin-top:-35svh}
+ .moment.lesson{padding:37svh 6vw 115px;align-items:start}
+ .lesson h2,.privacy h2{font-size:clamp(30px,8vw,44px)}
+ .lesson-copy>p,.privacy p{font-size:17px;margin-top:12px}
+ .experiment{margin:18px 0}
+ .experiment button{font-size:clamp(13px,3.7vw,18px)}
+ .privacy{flex-direction:column;padding:80px 6vw 120px}
+ .privacy>.pose{width:48vw}
+}
+@media(max-height:500px) and (max-width:850px){
+ .companion{height:100svh;width:34%;background:transparent}
+ .mascot{width:32vw}
+ .companion+.lesson{margin-top:-100svh}
+ .moment.lesson{padding:85px 5% 95px;padding-inline-start:36%}
+}
+@media(prefers-reduced-motion:reduce){.journey{transition:none}}
+

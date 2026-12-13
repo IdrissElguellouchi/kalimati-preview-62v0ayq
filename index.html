@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head><meta name="robots" content="noindex,nofollow,noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f2">
+  <meta name="description" content="Kalimati réunit jeux éducatifs, CAA, orthophonie et suivi des progrès des enfants autistes à la maison, à l’école et au cabinet.">
+  <title>Kalimati | Jeux, communication et suivi des progrès</title>
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/atkinson-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/lina-hd-0.webp" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./story.css">
+  <link rel="stylesheet" href="./companion.css">
+  <link rel="stylesheet" href="./navigation.css">
+  <script src="./scribble.js"></script>
+  <script src="./navigation.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true" dir="ltr">
+    <div><img src="./assets/logo.svg" width="84" height="84" alt=""><span>Kalimati</span><span lang="ar">كلماتي</span></div>
+  </div>
+  <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+  <header class="header wrap">
+    <a class="brand" href="./index.html" aria-label="Kalimati, accueil"><img src="./assets/logo.svg" width="38" height="38" alt=""><span>Kalimati</span><span class="brand-ar" lang="ar">كلماتي</span></a>
+    <div class="header-actions">
+      <button class="nav-toggle" aria-controls="primary" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+      <nav id="primary">
+        <a href="./fonctionnement.html" data-ar="كيف يعمل؟">Comment ça marche</a>
+        <a href="https://www.kalimati.ma/familles.html" data-ar="العائلات">Familles</a>
+        <a href="https://www.kalimati.ma/professionnels.html" data-ar="المختصّون">Soignants</a>
+        <a href="https://www.kalimati.ma/progres.html" data-ar="التقدّم">Progrès</a>
+        <a href="https://www.kalimati.ma/guides/index.html" data-ar="الأدلّة">Guides</a>
+        <a href="https://www.kalimati.ma/donnees.html" data-ar="بياناتكم">Vos données</a>
+      </nav>
+      <button class="language" type="button" aria-label="Passer en arabe" lang="ar">العربية</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="premiere" id="debut" aria-labelledby="film-title">
+      <div class="intro" hidden>
+      <div class="film">
+        <video id="lina" muted playsinline preload="auto" poster="./assets/lina-hd-0.webp" aria-describedby="synopsis">
+          <source media="(max-width: 820px)" src="./assets/lina-mobile.mp4" type="video/mp4">
+          <source src="./assets/lina-hd.mp4" type="video/mp4">
+        </video>
+        <span class="subtitles" aria-hidden="true"></span>
+        <span class="speech" aria-hidden="true" data-i18n="water" hidden>Eau</span>
+        <button type="button" class="playback" aria-label="Lire le film">▶</button>
+        <p class="skip" id="synopsis" data-i18n="synopsis">Lina pointe du doigt. Sa maman ne comprend pas. Lina prend sa tablette et touche la goutte. « Eau » apparaît. Sa maman lui tend un verre et toutes deux sourient.</p>
+      </div>
+      <button type="button" class="skip-intro text-link" data-i18n="skipFilm">Passer le film</button>
+      </div>
+      <div class="landing">
+      <div class="pitch wrap">
+        <h1 id="film-title" data-i18n-html="filmTitle">Entre deux séances, <em>chaque progrès compte.</em></h1>
+        <p data-i18n="filmBody">Avec Kalimati, votre enfant joue, communique et gagne en autonomie. Vous suivez ses progrès et choisissez ce que vous partagez avec l’école et les soignants.</p>
+      </div>
+
+      </div>
+    </section>
+    <div class="journey">
+      <aside class="companion" aria-hidden="true">
+        <div class="spotlight"></div>
+        <div class="mascot"><div class="pose p0"></div></div>
+      </aside>
+      <section class="moment lesson" id="parler" data-pose="0" data-tone="#0b4643" aria-labelledby="parler-title">
+        <div class="lesson-copy">
+          <h2 id="parler-title" data-i18n="parlerH">Un mot, puis une phrase.</h2>
+          <p data-i18n="parlerP">Lina veut encore de l’eau. Elle retrouve ses images, les assemble et laisse Kalimati dire la phrase en français, en darija ou en arabe.</p>
+          <div class="experiment">
+            <output aria-live="polite">Je veux de l’eau.</output>
+            <div><button type="button" aria-pressed="true" data-i18n="parlerOption0" data-fr="Je veux de l’eau." data-ar="أريد ماءً.">Une demande</button>
+<button type="button" aria-pressed="false" data-i18n="parlerOption1" data-fr="Encore !" data-ar="المزيد!">Encore</button>
+<button type="button" aria-pressed="false" data-i18n="parlerOption2" data-fr="Je veux encore de l’eau." data-ar="أريد المزيد من الماء.">La phrase</button></div>
+          </div>
+          <div class="principle"><h3 data-i18n="parlerS">La communication alternative et améliorée (CAA)</h3><p data-i18n="parlerA">Quand un adulte montre une image en prononçant le mot, Lina voit comment utiliser ce symbole. Elle peut s’en servir pour faire une demande, même sans parler.</p> <a href="https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/" target="_blank" rel="noopener">ASHA</a></div>
+        </div>
+      </section>
+      <section class="moment lesson" id="maison" data-pose="1" data-tone="#663624" aria-labelledby="maison-title">
+        <div class="lesson-copy">
+          <h2 id="maison-title" data-i18n="maisonH">À toi de jouer, Lina.</h2>
+          <p data-i18n="maisonP">Un cube sur l’autre. Lina regarde, puis essaie à son tour. Dans les jeux de Kalimati, les parents voient quels essais elle réussit seule et lesquels demandent un coup de main.</p>
+          <div class="experiment">
+            <output aria-live="polite">Je regarde le geste.</output>
+            <div><button type="button" aria-pressed="true" data-i18n="maisonOption0" data-fr="Je regarde le geste." data-ar="أراقب الحركة.">Modèle</button>
+<button type="button" aria-pressed="false" data-i18n="maisonOption1" data-fr="On me montre où poser le cube." data-ar="أرى أين أضع المكعّب.">Indice</button>
+<button type="button" aria-pressed="false" data-i18n="maisonOption2" data-fr="J’essaie toute seule." data-ar="أجرّب وحدي.">Essai libre</button></div>
+          </div>
+          <div class="principle"><h3 data-i18n="maisonS">L’aide progressive</h3><p data-i18n="maisonA">Laisser un temps de réponse avant de montrer l’indice donne à Lina l’occasion d’essayer seule. Les jeux sont reliés à 134 objectifs répartis en 23 domaines du référentiel ABLLS-R.</p> <a href="https://afirm.fpg.unc.edu/sites/afirm.fpg.unc.edu/files/imce/resources/TD%20EBP%20Brief%20Packet.pdf" target="_blank" rel="noopener">AFIRM</a></div>
+        </div>
+      </section>
+      <section class="moment lesson" id="ecole" data-pose="2" data-tone="#144562" aria-labelledby="ecole-title">
+        <div class="lesson-copy">
+          <h2 id="ecole-title" data-i18n="ecoleH">Après le savon, je fais quoi ?</h2>
+          <p data-i18n="ecoleP">À l’école, Lina ouvre « Ma journée ». Ses photos et une voix familière la guident pour se laver les mains. Son accompagnante peut noter les étapes faites sans rappel.</p>
+          <div class="experiment">
+            <output aria-live="polite">Je frotte mes mains.</output>
+            <div><button type="button" aria-pressed="true" data-i18n="ecoleOption0" data-fr="Je frotte mes mains." data-ar="أفرك يديّ.">Savonner</button>
+<button type="button" aria-pressed="false" data-i18n="ecoleOption1" data-fr="Je rince la mousse." data-ar="أشطف الرغوة.">Rincer</button>
+<button type="button" aria-pressed="false" data-i18n="ecoleOption2" data-fr="Je prends la serviette." data-ar="آخذ المنشفة.">Sécher</button></div>
+          </div>
+          <div class="principle"><h3 data-i18n="ecoleS">Décomposer un geste</h3><p data-i18n="ecoleA">Une suite d’images rend chaque étape visible. Lina peut retrouver la suite sans retenir toute la consigne. Les adultes voient précisément à quel moment proposer de l’aide.</p> <a href="https://afirm.fpg.unc.edu/sites/afirm.fpg.unc.edu/files/imce/resources/TA%20Step-by-Step.pdf#page=3" target="_blank" rel="noopener">AFIRM</a></div>
+        </div>
+      </section>
+      <section class="moment lesson" id="emotions" data-pose="3" data-tone="#47385e" aria-labelledby="emotions-title">
+        <div class="lesson-copy">
+          <h2 id="emotions-title" data-i18n="emotionsH">Je peux demander une pause.</h2>
+          <p data-i18n="emotionsP">Le bruit de la classe devient trop fort. Dans « Émotions », Lina peut montrer ce qu’elle ressent, puis retrouver son coin calme. Aucun score à atteindre.</p>
+          <div class="experiment">
+            <output aria-live="polite">La sonnerie retentit.</output>
+            <div><button type="button" aria-pressed="true" data-i18n="emotionsOption0" data-fr="La sonnerie retentit." data-ar="يرنّ الجرس.">Avant</button>
+<button type="button" aria-pressed="false" data-i18n="emotionsOption1" data-fr="Je me couvre les oreilles." data-ar="أغطّي أذنيّ.">Pendant</button>
+<button type="button" aria-pressed="false" data-i18n="emotionsOption2" data-fr="Je retrouve mon lapin au calme." data-ar="أحتضن أرنبي في مكان هادئ.">Après</button></div>
+          </div>
+          <div class="principle"><h3 data-i18n="emotionsS">Repérer ce qui se passe autour d’elle</h3><p data-i18n="emotionsA">Le journal ABC aide l’adulte à décrire ce qui précède un moment difficile, ce qui se passe et ce qui suit. Ces observations aident à explorer des adaptations, sans conclure trop vite sur la cause.</p> <a href="https://www.nice.org.uk/guidance/cg170/chapter/Recommendations" target="_blank" rel="noopener">NICE</a></div>
+        </div>
+      </section>
+      <section class="moment lesson" id="cabinet" data-pose="4" data-tone="#50332f" aria-labelledby="cabinet-title">
+        <div class="lesson-copy">
+          <h2 id="cabinet-title" data-i18n="cabinetH">Le son « o » devant le miroir.</h2>
+          <p data-i18n="cabinetP">Lina s’entraîne avec son orthophoniste. Les ateliers en français et en darija abordent les sons, les phrases, les échanges et l’intonation.</p>
+          <div class="experiment">
+            <output aria-live="polite">J’écoute le son « o ».</output>
+            <div><button type="button" aria-pressed="true" data-i18n="cabinetOption0" data-fr="J’écoute le son « o »." data-ar="أستمع إلى الصوت.">Modèle</button>
+<button type="button" aria-pressed="false" data-i18n="cabinetOption1" data-fr="Je regarde mes lèvres s’arrondir." data-ar="أراقب حركة شفتيّ.">Miroir</button>
+<button type="button" aria-pressed="false" data-i18n="cabinetOption2" data-fr="Je réécoute mon essai." data-ar="أستمع إلى محاولتي.">Écoute</button></div>
+          </div>
+          <div class="principle"><h3 data-i18n="cabinetS">Le retour visuel</h3><p data-i18n="cabinetA">Le miroir permet à Lina de comparer le mouvement de ses lèvres au modèle. Pour préparer la séance suivante, l’orthophoniste peut revoir les essais enregistrés et le délai de réponse.</p> <a href="https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/" target="_blank" rel="noopener">ASHA</a></div>
+        </div>
+      </section>
+    </div>
+    <section class="moment suivi" id="suivi" aria-labelledby="suivi-title">
+      <div class="analysis-copy">
+        <h2 id="suivi-title" data-i18n="question">Qu’est-ce que Lina fait seule aujourd’hui ?</h2>
+        <div class="perspectives"></div>
+        <p class="insight"></p>
+        <p class="capabilities"></p>
+      </div>
+      <figure class="report">
+        <figcaption><i class="pose p5"></i><strong></strong></figcaption>
+        <div class="plot"></div>
+        <small data-i18n="sample">Exemple illustratif avec des données fictives</small>
+      </figure>
+    </section>
+    <footer class="privacy">
+      <div class="pose p3" aria-hidden="true"></div>
+      <div><h2 data-i18n="lastH">Sa journée lui appartient.</h2>
+      <p data-i18n="lastP">Sans compte, même hors ligne après installation. Les données restent par défaut sur votre appareil. Vous pouvez envoyer une fiche sous code au cabinet ou activer le partage en équipe.</p>
+      <small data-i18n="credit">Lina est un personnage fictif. Illustrations créées avec l’IA.</small><button class="replay" data-i18n="replay">Revoir le film</button></div>
+    </footer>
+  </main>
+  <div class="pitch dock home-dock"><button class="button try" aria-describedby="trial-note"><span data-i18n="try">Essayer Kalimati</span></button><small id="trial-note" data-i18n="free">Gratuit, sans compte</small></div>
+  <dialog id="app-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><div><strong id="dialog-title" data-i18n="dialogTitle">À vous de découvrir Kalimati.</strong><span data-i18n="dialogSub">L’application, directement ici.</span></div><button id="close-dialog" aria-label="Fermer l’application">×</button></div><div class="frame-wrap"><p class="frame-loading" data-i18n="loading">Chargement de Kalimati…</p><iframe id="app-frame" title="Application Kalimati" allow="autoplay" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="dialog-footer"><span data-i18n="frameHelp">L’application ne s’affiche pas ?</span><a href="https://elguellouchi.github.io/Kalimati/essai/" target="_blank" rel="noopener" data-i18n="openApp">Ouvrir dans un nouvel onglet</a></div></dialog>
+</body>
+</html>
+
